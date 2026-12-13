@@ -1,69 +1,69 @@
 class Octelium < Formula
   desc "Octelium CLI suite: octelium, octeliumctl, and octops"
   homepage "https://octelium.com"
-  version "0.54.0"
+  version "0.55.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-darwin-amd64.tar.gz"
-      sha256 "2a3be1d8f93cef59b464bae63c97e49766ef3ae1fb7f3bb636e79f1b18b8aba0"
+      url "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-darwin-amd64.tar.gz"
+      sha256 "afca4f8e70bdac752f9961a589df715e16e67501faddc85ac802c2b1cdbdfd1e"
 
       resource "octeliumctl" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-darwin-amd64.tar.gz"
-        sha256 "84dea5d8f48c83a998ced32eac611a2b45668772ea16d683c7b88996ae625e26"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-darwin-amd64.tar.gz"
+        sha256 "bd574468401291f67ee128c7b80f8f70ef97dc2bcfd0c11a75d89ee535fd6677"
       end
 
       resource "octops" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-darwin-amd64.tar.gz"
-        sha256 "29b17bc8728df917870c95456b237ca97465dd411c214f1f0d6fa6aa0f608c2f"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-darwin-amd64.tar.gz"
+        sha256 "4d3556e8c421342991cf516dcebbc9fe0cf23572989fd16bb5392f95e622ac70"
       end
     end
 
     on_arm do
-      url "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-darwin-arm64.tar.gz"
-      sha256 "5cb457f0dff0a1a8d915620ea4185805d35a75c229ef2c19d6364d29ff5a6277"
+      url "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-darwin-arm64.tar.gz"
+      sha256 "60d0119cd51b4e837cb3177890a8070d3fb624b61ab5aace167acb293adb247f"
 
       resource "octeliumctl" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-darwin-arm64.tar.gz"
-        sha256 "5a35624fd0881f29b562fa69574d66a0c7b8041967f415a646feb32258b8d03b"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-darwin-arm64.tar.gz"
+        sha256 "9f8ad9d3c36944eeeaa920c4be35088c01eacfda1c4b9964bc701e2a82d9bc5b"
       end
 
       resource "octops" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-darwin-arm64.tar.gz"
-        sha256 "1a859de322d3e13f4bea0d4e5ebf1cde5164eb9cf603022eae9b46b24bb9b458"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-darwin-arm64.tar.gz"
+        sha256 "03c49557ca3d9aca8f6b937de37309dbbbf73585f3ed09d5584173c7e8baeaac"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-linux-amd64.tar.gz"
-      sha256 "40091d4827f62e2866ba9223f5700054a9614ce7aac3edf24d97f9fb7c365563"
+      url "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-linux-amd64.tar.gz"
+      sha256 "68661729550f26ab8386e1d57e9eeb8c50636942538e69dff4aa2671a9763e3d"
 
       resource "octeliumctl" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-linux-amd64.tar.gz"
-        sha256 "dc12b8b8c05f37f78b3e3df3a57b7167672c3ff24dc4cb0efa6592f804b1f42b"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-linux-amd64.tar.gz"
+        sha256 "767271fedb9e4120a6792ff1d3b798c0672ab46b95a1713f4f2a2ac7e4aa96aa"
       end
 
       resource "octops" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-linux-amd64.tar.gz"
-        sha256 "83213ef97dec45ce6feca3559d6fc55e056c8c2fd4ce72add64535eed51a40fb"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-linux-amd64.tar.gz"
+        sha256 "bdaa9ba49b76890acb3c25a240cbf7c53d54649944a21d0b4a3243e3cdf0d0a7"
       end
     end
 
     on_arm do
-      url "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-linux-arm64.tar.gz"
-      sha256 "09dc4ee430b4f417e8290f0a443e4c4d0fea3d2b7693bdf252b4bb341702323a"
+      url "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-linux-arm64.tar.gz"
+      sha256 "8472eb6a68634ed9d4d55d089e977c1cf39c54ddb64fcb27d5e39e90b7a3fab1"
 
       resource "octeliumctl" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-linux-arm64.tar.gz"
-        sha256 "fe6b2ff67008cacd34d13ac274dbbae99a1f7a49608acc85cfdef0715c034450"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-linux-arm64.tar.gz"
+        sha256 "aeb5bbe52e4baf24d719af4972fabdc50da20d298746c7f3ba2a1d2b9bc3a3b6"
       end
 
       resource "octops" do
-        url "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-linux-arm64.tar.gz"
-        sha256 "70cf94a9c93a9f79af717d74475fe9ff61297a1e6c6aaeea47bdfe83fdd49559"
+        url "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-linux-arm64.tar.gz"
+        sha256 "1262c86e440274882d83238cffb3c65e2ea9359415cf745e19ad64f3eceb5e24"
       end
     end
   end
